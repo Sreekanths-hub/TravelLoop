@@ -12,9 +12,6 @@ Travelloop is a modern full-stack web application built with Next.js, Prisma, Po
 - **Object Storage:** [R2](https://www.cloudflare.com/products/r2/) for media and file storage
 - **Search:** [Meilisearch](https://www.meilisearch.com/) for fast, typo-tolerant search
 
-## Environment Variables
-
-See [.env.example](.env.example) for required variables. Copy and rename to `.env` and fill in your values.
 
 ## Scripts
 
